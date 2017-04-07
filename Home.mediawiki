@@ -1,0 +1,41 @@
+== pkg(7): image packaging system ==
+
+pkg(7), the image packaging system (IPS), is an attempt to design and implement a software delivery system with interaction with a network repository as its primary design goal. Other key ideas are: safe execution for zones and other installation contexts, use of ZFS for efficiency and rollback, preventing the introduction of incorrect or incomplete packages, and efficient use of bandwidth.
+
+=== Reporting bugs ===
+
+We would really like to eliminate any bug you encounter—so every bug report we receive is valued. Should you run into a bug, please file an issue.
+
+=== Getting more involved ===
+
+Currently, public inquiries may be sent to ''pkg-inquiry_ww_grp AT oracle.com''. Short essays and notes on various topics—such as [https://github.com/oracle/solaris-ips/blob/master/doc/filter.txt content filtering], [https://github.com/oracle/solaris-ips/blob/master/doc/elf-jar-handling.txt handling of ELF dependencies], and some [https://github.com/oracle/solaris-ips/blob/master/doc/rfes.txt initial RFEs]—can be found in the ''doc/'' directory of the repository. More specific hints can be found in the [[Developer Information|Developer Information Page]].  If you want to experiment, you can use the image-create subcommand of pkg(1) to create your own image that subscribes to the release/ repository:
+
+<pre name="sh">$ pkg image-create -F -p http://pkg.oracle.com/solaris/release/ /path/to/image</pre>
+
+(If you're interested in developing pkg(7)-style packages, the best step at present is to join the discussion. As support for multiple package authors is fleshed out, we'll set up additional test publication spaces or repositories.)
+
+The source code is stored in a git repository here at github.com. You can get a copy of the source tree via:
+
+<pre name="sh">$ git clone https://github.com/oracle/solaris-ips.git</pre>
+
+Contributors to all Oracle open-source projects are required to sign the [http://www.oracle.com/technetwork/community/oca-486395.html Oracle Contributor Agreement(OCA)].
+
+Please contact pkg-inquiry_ww_grp@oracle.com to discuss the details of contributing to the Image Packaging System.
+
+At present, pkg(7) is implemented in Python; we're developing in an ON-sympathetic coding style.
+
+=== Documentation and architecture process ===
+
+Current official documentation is available [https://docs.oracle.com/cd/E53394_01/html/E54739/index.html here]. Also, you can read the draft manual pages directly out of the source code repository:
+* [https://github.com/oracle/solaris-ips/blob/master/src/man/pkg.1 pkg(1)], the retrieval and installation client,
+* [https://github.com/oracle/solaris-ips/blob/master/src/man/pkgsend.1 pkgsend(1)], the publication client,
+* [https://github.com/oracle/solaris-ips/blob/master/src/man/pkgrecv.1 pkgrecv(1)], the raw contents retrieval utility,
+* [https://github.com/oracle/solaris-ips/blob/master/src/man/pkg.depotd.1m pkg.depotd(1M)], the depot server, and
+* [https://github.com/oracle/solaris-ips/blob/master/src/man/pkg.7 pkg(7)], the system overview.
+
+=== Background reading ===
+
+The project team and former colleague have explained some of the ingoing assumptions behind the project in a series of blog posts:
+
+* [http://blogs.oracle.com/barts/ Bart] on [http://blogs.oracle.com/barts/entry/rethinking_patching ''Rethinking patching''], and
+* [http://blogs.oracle.com/sch/ ''Stephen''] on [http://blogs.oracle.com/sch/entry/observations_on_packaging ''Observations on packaging''], [http://blogs.oracle.com/sch/entry/pkg_1_a_no_scripting ''pkg(5): a no scripting zone''], [http://blogs.oracle.com/sch/entry/pkg_leaving_the_build_system ''pkg(5): leaving the build system out''], and [http://blogs.oracle.com/sch/entry/pkg_no_more_installer_magic ''pkg(5): no more installer magic''].

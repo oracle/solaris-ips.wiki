@@ -12,13 +12,11 @@ You can find basic info on how to build, test, and use pkg in repository [https:
 
 <pre name="sh">$ pkg image-create -F -p http://pkg.oracle.com/solaris/release/ /path/to/image</pre>
 
-(If you're interested in developing pkg(7)-style packages, the best step at present is to join the discussion. As support for multiple package authors is fleshed out, we'll set up additional test publication spaces or repositories.)
-
 The source code is stored in a git repository here at github.com. You can get a copy of the source tree via:
 
 <pre name="sh">$ git clone https://github.com/oracle/solaris-ips.git</pre>
 
-Contributors to all Oracle open-source projects are required to sign the [https://oca.opensource.oracle.com/ Oracle Contributor Agreement(OCA)].
+Contributors to all Oracle open-source projects are required to sign the [https://oca.opensource.oracle.com/ Oracle Contributor Agreement(OCA)], see [https://github.com/oracle/solaris-ips/blob/master/CONTRIBUTING.md CONTRIBUTING] for further information.
 
 Feel free to ask in Issues to discuss the details of contributing to the Image Packaging System, or contact pkg-inquiry_ww_grp@oracle.com.
 

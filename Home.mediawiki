@@ -8,7 +8,7 @@ We would really like to eliminate any bug you encounter — so every bug report 
 
 === Getting more involved ===
 
-You can find basic info on how to build, test, and use pkg in repository [https://github.com/oracle/solaris-ips/blob/master/README.md README]. Short essays and notes on various topics—such as [https://github.com/oracle/solaris-ips/blob/master/doc/filter.txt content filtering], [https://github.com/oracle/solaris-ips/blob/master/doc/elf-jar-handling.txt handling of ELF dependencies], and some [https://github.com/oracle/solaris-ips/blob/master/doc/rfes.txt initial RFEs] — can be found in the ''doc/'' directory of the repository.
+You can find basic info on how to build, test, and use pkg in repository [https://github.com/oracle/solaris-ips/blob/master/README.md README]. Short essays and notes on various topics — such as [https://github.com/oracle/solaris-ips/blob/master/doc/filter.txt content filtering], [https://github.com/oracle/solaris-ips/blob/master/doc/elf-jar-handling.txt handling of ELF dependencies], and some [https://github.com/oracle/solaris-ips/blob/master/doc/rfes.txt initial RFEs] — can be found in the ''doc/'' directory of the repository.
 
 If you want to experiment, you can use the image-create subcommand of pkg(1) to create your own image that subscribes to the release/ repository:
 
